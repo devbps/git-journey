@@ -1,2 +1,4 @@
 one1
 stage and commit now in main
+
+new merge conflict simulation
