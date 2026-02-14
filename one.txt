@@ -1,4 +1,7 @@
 one1
+<<<<<<< HEAD
 stage and commit now in main
 merge conflict444
 new line log
+=======
+>>>>>>> b36d46fddc1a4d8d917dd901308fbe77f3ab9634
